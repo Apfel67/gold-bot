@@ -1,12 +1,12 @@
 {
-  "last_bar": "2026-12-08T16:00:00-05:00",
+  "last_bar": "2026-12-08T18:00:00-05:00",
   "broker": {
     "balance": 687.285563,
     "position": null,
-    "eurusd": 1.0866022109985352
+    "eurusd": 1.0868383646011353
   },
   "engine": {
-    "day": "2026-12-08",
+    "day": "2026-12-09",
     "losses_today": 0,
     "paused": false,
     "trades": 17,
