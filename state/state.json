@@ -1,28 +1,18 @@
 {
-  "last_bar": "2026-12-30T21:00:00-05:00",
+  "last_bar": "2026-12-30T22:00:00-05:00",
   "broker": {
-    "balance": 693.238458,
-    "position": {
-      "side": -1,
-      "qty": 1.03,
-      "entry_price": 3549.100048828125,
-      "stop": 3585.0,
-      "entry_time": "2026-12-30T10:00:00-05:00",
-      "risk_eur": 34.61617084924103,
-      "stop_dist": 35.699951171875,
-      "financing_eur": 0.5651951059810939,
-      "financed_until": "2026-12-31"
-    },
-    "eurusd": 1.0599957704544067
+    "balance": 662.714081,
+    "position": null,
+    "eurusd": 1.0595465898513794
   },
   "engine": {
     "day": "2026-12-31",
-    "losses_today": 0,
+    "losses_today": 1,
     "paused": false,
-    "trades": 22,
+    "trades": 23,
     "wins": 8,
-    "sum_r": 4.830219891864459,
-    "loss_streak": 0,
+    "sum_r": 3.93209708507468,
+    "loss_streak": 1,
     "max_streak": 6,
     "min_balance": 558.0040430949553
   },
